@@ -32,18 +32,21 @@ object Analytics {
         applicationScope.launch(block = block)
 
     fun setup(context: Context) {
-        val apiKey = BuildConfig.POSTHOG_API_KEY
-        if (apiKey.isBlank()) {
+        val projectToken = BuildConfig.POSTHOG_API_KEY
+        if (projectToken.isBlank()) {
             Log.i(TAG, "PostHog API key is empty. Analytics disabled.")
             return
         }
 
         val config = PostHogAndroidConfig(
-            apiKey = apiKey,
+            projectToken = projectToken,
             captureApplicationLifecycleEvents = false,
             captureDeepLinks = false,
             captureScreenViews = false,
+            capturePushNotificationSubscriptions = false,
+            capturePushNotificationOpened = false,
         ).apply {
+            surveys = true
             debug = BuildConfig.DEBUG_MODE
             flushIntervalSeconds = 5
             flushAt = if (BuildConfig.DEBUG_MODE) 1 else 10

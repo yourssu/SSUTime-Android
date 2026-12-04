@@ -45,8 +45,8 @@ android {
         applicationId = "com.yourssu.ssutime.v2"
         minSdk = 26
         targetSdk = 36
-        versionCode = 63
-        versionName = "1.2.9"
+        versionCode = 64
+        versionName = "1.2.10"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField(
@@ -144,6 +144,7 @@ dependencies {
     implementation(libs.google.play.app.update)
     implementation(libs.install.referrer)
     implementation(libs.posthog.android)
+    implementation(libs.posthog.android.surveys.compose)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.test.core)

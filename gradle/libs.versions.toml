@@ -25,7 +25,8 @@ kotlinxCoroutines = "1.11.0"
 kotlinxSerialization = "1.11.0"
 ktor = "3.5.0"
 lms = "1.6.13"
-posthog = "3.56.7"
+posthog = "4.2.4"
+posthogSurveysCompose = "1.1.0"
 slf4j = "2.0.18"
 
 [libraries]
@@ -75,6 +76,7 @@ ktor-content-negotiation = { module = "io.ktor:ktor-client-content-negotiation",
 ktor-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
 lms = { module = "io.github.chlwhdtn03:lms", version.ref = "lms" }
 posthog-android = { module = "com.posthog:posthog-android", version.ref = "posthog" }
+posthog-android-surveys-compose = { module = "com.posthog:posthog-android-surveys-compose", version.ref = "posthogSurveysCompose" }
 slf4j-nop = { module = "org.slf4j:slf4j-nop", version.ref = "slf4j" }
 
 [plugins]
